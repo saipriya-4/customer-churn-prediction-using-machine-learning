@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/saipriya-4/customer-churn-prediction-using-machine-learning.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
